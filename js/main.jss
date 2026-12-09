@@ -201,11 +201,17 @@ function performSearch() {
 const devLogsData = {
     'garage': {
         category: 'DEV LOG #04',
-        title: 'GARAGE & TUNING OVERHAUL',
-        banner: 'https://i.postimg.cc/KjFR4M6f/speed-up-new-ss.png',
-        intro: 'We are thrilled to announce a complete overhaul of the garage and vehicle customization mechanics in Speed Up. Our goal is to bring deep, real-time mechanical tweaking straight to your fingertips.',
-        middleImg: 'https://i.postimg.cc/yN4BVH49/Speed-Up-new-ss-2.png',
-        body: 'From engine swaps, turbocharger pressure adjustments, to visual aerodynamic kits, every modification directly alters your vehicle handling physics. Test your custom builds in live dyno sessions before hitting the street circuits.'
+        title: 'Speed UP: The City Racer — Winter Rush Update',
+banner: 'https://i.postimg.cc/kRJ3qNxd/speed-up-winter-update-screenshort.png',
+intro: 'December brings a major milestone for Speed UP: The City Racer. This month, we are rolling out Winter Rush, our biggest seasonal update yet. Over the past few weeks, our focus has been on transforming the city\'s atmosphere, adding meaningful progression systems, and laying the groundwork for what comes next in the world of Speed UP.',
+middleImg: 'https://i.postimg.cc/vmbFCGBH/speed-up-winter-update-ss.png',
+body: [
+    'A Winter Makeover for the Streets: The first thing you will notice when you load into the city is the atmosphere. We have given the game\'s graphics a subtle visual polish, refining how the streets and surroundings feel as you tear through the night. Alongside those visual improvements, the entire city has been dressed up for the season with winter and Christmas decorations. Whether you are cruising down main avenues or cutting through tight corners, the festive details give the map a fresh seasonal identity without losing its underground street-racing edge. Alongside the visual changes, we have also spent time optimizing performance under the hood so the experience runs smoother across the board.',
+    'Your Safehouse & Two New Rides: Every street racer needs a place to call home, and in Winter Rush, we are introducing the Safehouse. It gives your progression a real anchor in the city and a dedicated space for your rides. Arriving alongside the Safehouse are two brand-new additions to the car roster: Shadow X and the Nishan GTC. Shadow X takes heavy inspiration from futuristic Japanese concept cars—sharp, low, and built to turn heads under city lights—while the Nishan GTC draws direct inspiration from the legendary GT-R, bringing aggressive styling and serious presence to the asphalt. To celebrate Christmas with the community, we have also put together a small seasonal task in the update: complete it, and Shadow X will be unlocked completely free and added straight to your garage.',
+    'Time Trials & The Speed Coins Economy: Racing is at its best when every second counts, which is why Time Trials are finally arriving in Winter Rush. These events let you push your driving lines to the limit, test your car control against the clock, and master the city\'s layout without distractions. With new ways to compete comes a brand-new reward loop powered by Speed Coins. As you take on challenges and put in work on the streets, you will earn Speed Coins—giving every run real value and setting the stage for how you grow your garage going forward.',
+    'Downtown Police Department & What Lies Ahead: The map itself is expanding with a brand-new unlocked location: the Downtown Police Department. Right now, the department is fully operational visually, adding a new layer of realism and presence to the city\'s downtown district. While it serves as a visual landmark in this update, it also hints at where we are taking the game next. In upcoming updates, you can expect things to heat up with dedicated police chase missions—and even the chance to switch sides, step into police cruisers, and hunt down criminals across the city.',
+    'Seamless Open-World Flow, Auto-Save & Speed UP Online Prep: We wanted the overall flow of Speed UP: The City Racer to feel much more seamless, so we have overhauled the UI and removed the separate mode menu altogether. Everything now happens organically inside the open-world map—no extra menus pulling you out of the immersion. To make sure your hard work is always protected, we have also implemented a proper Auto-Save system that keeps your progress safely stored as you play. Finally, while you will not see it on the surface just yet, we have integrated a background dummy login system into this build—an early piece of infrastructure built specifically for Speed UP Online, which we aim to activate around our next major update.'
+],
     },
     'map': {
         category: 'WORLD REVEAL',
@@ -217,11 +223,11 @@ const devLogsData = {
     },
     'soundtrack': {
         category: 'AUDIO DEEP DIVE',
-        title: 'OFFICIAL SOUNDTRACK REVEAL',
-        banner: 'https://cdn.corenexis.com/f/QR27DNcnrY9.png',
-        intro: 'Sound design is half the experience. Today, we reveal our official dynamic soundtrack pipeline crafted to amplify adrenaline during intense races.',
-        middleImg: 'https://cdn.corenexis.com/f/0T1bgFlHLZU.png',
-        body: 'Featuring high-energy synthwave, bass-heavy electronic tracks, and authentic binaural recordings of real-world high-performance exhaust notes.'
+        title: 'Daily Task & Speed Pass',
+        banner: 'https://i.postimg.cc/qqnmxZKK/Daily-task-ui-for-webiste.png',
+        intro: 'To keep you all engage we are introducing daily task system in the game with a speed pass. Daily task let you engage in the game by giving you rewards and diffrent type of task daily.',
+        middleImg: 'https://i.postimg.cc/W12vtMRC/Poster-for-chrismas-for-speed-up-(1).png',
+        body: 'We have also introduced the Speed Pass, a fast-paced progression system similar to a Battle Pass. Players can complete challenges, level up quickly, and unlock exciting rewards throughout the season. By progressing through the Speed Pass, players can even earn an exclusive Hyper Car. The Speed Pass is divided into two tiers: Free Tier - Available to all players at no cost. Earn rewards such as in-game currency, customization items, and other valuable bonuses as you progress. VIP Tier - Designed for premium players, the VIP Speed Pass unlocks additional exclusive rewards, premium customization items, extra currency, and special perks. VIP players can progress through both the Free and VIP reward tracks simultaneously, maximizing their rewards and earning the exclusive Hyper Car faster. Whether you are a free player or a VIP member, the Speed Pass offers plenty of opportunities to earn rewards and enhance your racing experience.'
     },
     'roadmap': {
         category: 'ROADMAP',
